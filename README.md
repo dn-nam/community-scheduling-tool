@@ -45,3 +45,7 @@ Three rules to keep:
 3. **`book_session` in the database has the final say** on double bookings and limits.
 
 If you change `STUDENT_LIMIT`, also change the "2" in the `student_limit` message in `lib/i18n.ts`.
+
+## License
+
+[MIT](LICENSE) for the code. The Đồng Hành name and logo belong to Quỹ học bổng Đồng Hành.
