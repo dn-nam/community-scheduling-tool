@@ -4,6 +4,13 @@ For [Quỹ học bổng Đồng Hành](https://donghanh.net) (Dong Hanh Scholars
 
 Overseas Vietnamese mentors set their weekly free hours once, in their own time zone. Students in Vietnam see those hours in Vietnam time and book. Vietnamese and English, phone first.
 
+**User manuals:** [open them all in Figma](https://www.figma.com/design/rwpH5xWVCjMibJoTU4QWSh/User-Mannual). No sign-in needed. Or go straight to one:
+
+| | Tiếng Việt | English |
+| --- | --- | --- |
+| Mentor | [Hướng dẫn cho mentor](https://www.figma.com/design/rwpH5xWVCjMibJoTU4QWSh/User-Mannual?node-id=6-226) | [Guide for mentors](https://www.figma.com/design/rwpH5xWVCjMibJoTU4QWSh/User-Mannual?node-id=6-228) |
+| Mentee | [Hướng dẫn cho mentee](https://www.figma.com/design/rwpH5xWVCjMibJoTU4QWSh/User-Mannual?node-id=6-230) | [Guide for mentees](https://www.figma.com/design/rwpH5xWVCjMibJoTU4QWSh/User-Mannual?node-id=6-232) |
+
 **Setting it up?** Follow [docs/HUONG-DAN-CAI-DAT.md](docs/HUONG-DAN-CAI-DAT.md) (Tiếng Việt) or [docs/SETUP.md](docs/SETUP.md) (English). For the decisions behind it, see [docs/PLAN.md](docs/PLAN.md).
 
 ## For developers
